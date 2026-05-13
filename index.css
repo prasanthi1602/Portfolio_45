@@ -1,0 +1,331 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#0f172a,#111827,#1e293b);
+  color:white;
+  overflow-x:hidden;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+  width:100%;
+  padding:20px 10%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:fixed;
+  top:0;
+  background:#0f172a;
+  z-index:1000;
+}
+
+.logo{
+  color:#38bdf8;
+}
+
+.nav-links{
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+}
+
+/* =========================
+   HOME SECTION
+========================= */
+
+.home{
+  min-height:100vh;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:120px 10%;
+  gap:50px;
+  flex-wrap:wrap;
+}
+
+.home-content{
+  flex:1;
+}
+
+.tag{
+  display:inline-block;
+  padding:10px 20px;
+  border-radius:30px;
+  background:#1e293b;
+  color:#38bdf8;
+  margin-bottom:20px;
+}
+
+h1{
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+h1 span{
+  color:#38bdf8;
+}
+
+.typing-text{
+  color:#38bdf8;
+  margin-bottom:20px;
+}
+
+.buttons{
+  display:flex;
+  gap:20px;
+  margin-top:30px;
+}
+
+.btn{
+  padding:14px 28px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.primary{
+  background:#47abd6;
+  color:white;
+}
+
+.secondary{
+  border:2px solid #38bdf8;
+  color:#38bdf8;
+}
+
+.socials{
+  display:flex;
+  gap:20px;
+  margin-top:30px;
+}
+
+.socials a{
+  width:50px;
+  height:50px;
+  border-radius:50%;
+  background:#1e293b;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  text-decoration:none;
+}
+
+.home-image img{
+  width:490px;
+  height:590px;
+  object-fit:cover;
+  border-radius:50%;
+  border:5px solid #38bdf8;
+}
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+section{
+  padding:100px 10%;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:50px;
+  color:#38bdf8;
+}
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:#1e293b;
+  border-radius:20px;
+
+  width:320px;
+  min-height:560px;
+
+  padding:25px;
+
+  display:flex;
+  flex-direction:column;
+
+  transition:0.3s ease;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.project-image{
+  width:100%;
+  height:280px;
+  object-fit:cover;
+  border-radius:15px;
+}
+
+.project-content{
+  display:flex;
+  flex-direction:column;
+  flex:1;
+
+  margin-top:20px;
+}
+
+.project-content h3{
+  margin-bottom:12px;
+}
+
+.project-content p{
+  flex-grow:1;
+  line-height:1.6;
+  margin-bottom:20px;
+}
+
+.btn.primary{
+  margin-top:auto;
+  width:fit-content;
+}
+
+/* =========================
+   ABOUT SECTION LARGE BOX
+========================= */
+
+#about .card{
+
+  width:100%;
+
+  max-width:1000px;
+
+  margin:0 auto;
+
+  background:#1e293b;
+
+  padding:25px 35px;
+
+  border-radius:35px;
+
+  display:flex;
+  align-items:center;
+
+  gap:px;
+
+  line-height:2.3;
+
+  box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* =========================
+   SKILLS / RESUME
+   HORIZONTAL BOXES
+========================= */
+
+#skills .card,
+#resume .card{
+
+  width:100%;
+
+  min-height:auto;
+
+  background:#1e293b;
+
+  padding:25px 35px;
+
+  border-radius:18px;
+
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+
+  gap:20px;
+
+  margin-bottom:25px;
+
+  flex-direction:row;
+
+  box-shadow:0 5px 15px rgba(0,0,0,0.25);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+  text-align:center;
+  padding:30px;
+  background:#0f172a;
+}
+
+.top-btn{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  width:50px;
+  height:50px;
+  border:none;
+  border-radius:50%;
+  background:#38bdf8;
+  color:white;
+  cursor:pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+  .home{
+    flex-direction:column-reverse;
+    text-align:center;
+  }
+
+  .buttons,
+  .socials{
+    justify-content:center;
+  }
+
+  h1{
+    font-size:40px;
+  }
+
+  .home-image img{
+    width:280px;
+    height:280px;
+  }
+
+  .card{
+    width:100%;
+    max-width:350px;
+  }
+
+  #about .card,
+  #skills .card,
+  #resume .card{
+    flex-direction:column;
+    text-align:center;
+  }
+}
